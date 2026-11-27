@@ -22,4 +22,4 @@ python design.py
 
 ---
 
-**Made with Afra**
+**Created by Afra**
